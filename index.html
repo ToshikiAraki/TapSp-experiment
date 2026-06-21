@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>発話とリズムの実験｜参加者募集</title>
+
+<!-- ============================================================
+     【要編集】本番前に差し替える項目
+     1. Google フォームのURL → "FORM_URL"（3か所）
+     2. 研究室名・担当者・連絡先メール
+     3. 所要時間・場所・謝礼
+     4. 倫理審査番号
+============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#f8f7f4; --ink:#18181a; --ink-soft:#6f6e6a;
+    --line:rgba(24,24,26,0.13); --line-2:rgba(24,24,26,0.07);
+    --serif:"Zen Old Mincho",serif; --sans:"Zen Kaku Gothic New",sans-serif;
+    --maxw:680px;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{ background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.9; font-size:16px; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 28px; }
+
+  header{ position:sticky; top:0; z-index:20; background:rgba(248,247,244,0.85); backdrop-filter:saturate(120%) blur(8px); border-bottom:1px solid var(--line-2); }
+  .bar{ max-width:var(--maxw); margin:0 auto; padding:15px 28px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  .brand{ font-family:var(--serif); font-weight:600; font-size:.95rem; letter-spacing:.04em; }
+  .bar .btn{ font-size:.82rem; padding:9px 18px; }
+
+  .btn{ display:inline-flex; align-items:center; gap:.5em; font-family:var(--sans); font-weight:500; font-size:.95rem; text-decoration:none; cursor:pointer; background:var(--ink); color:var(--paper); padding:14px 28px; border:1px solid var(--ink); border-radius:2px; transition:opacity .18s ease, transform .18s ease; }
+  .btn:hover{ opacity:.82; transform:translateY(-1px); }
+  .btn .arr{ transition:transform .18s ease; }
+  .btn:hover .arr{ transform:translateX(3px); }
+
+  .hero{ padding:96px 0 72px; }
+  .eyebrow{ font-size:.78rem; letter-spacing:.14em; color:var(--ink-soft); margin-bottom:26px; }
+  h1{ font-family:var(--serif); font-weight:600; font-size:clamp(1.9rem,4.6vw,2.7rem); line-height:1.55; margin-bottom:24px; }
+  .lead{ font-size:1.04rem; color:var(--ink-soft); max-width:50ch; text-wrap: pretty; }
+  .meta{ margin:32px 0 30px; padding-top:24px; border-top:1px solid var(--line-2); display:grid; gap:6px; font-size:.92rem; }
+  .meta div{ display:flex; gap:14px; }
+  .meta dt{ color:var(--ink-soft); min-width:5.5em; }
+  .meta dd{ font-weight:500; }
+  .cta-note{ font-size:.82rem; color:var(--ink-soft); margin-top:14px; }
+  h1 .nobr{ white-space:nowrap; }
+  section.block{ padding:46px 0; border-top:1px solid var(--line); }
+  h2{ font-family:var(--serif); font-weight:600; font-size:1.4rem; margin-bottom:18px; }
+  .block p{ color:var(--ink-soft); }
+  .lead .nobr{ white-space:nowrap; }
+
+  ul.checks{ list-style:none; display:grid; gap:11px; }
+  ul.checks li{ position:relative; padding-left:22px; }
+  ul.checks li::before{ content:""; position:absolute; left:0; top:.82em; width:6px; height:6px; background:var(--ink); }
+
+  .register{ background:var(--ink); color:var(--paper); padding:52px 36px; text-align:center; }
+  .register h2{ color:var(--paper); margin-bottom:12px; }
+  .register p{ color:rgba(248,247,244,0.68); margin-bottom:24px; }
+  .register .btn{ background:var(--paper); color:var(--ink); border-color:var(--paper); }
+  .register .btn:hover{ opacity:.88; }
+
+  footer{ border-top:1px solid var(--line); padding:38px 0 56px; }
+  footer .lab{ font-family:var(--serif); font-weight:600; font-size:.98rem; margin-bottom:4px; }
+  footer .fmeta{ font-size:.84rem; color:var(--ink-soft); line-height:1.95; }
+  footer a{ color:var(--ink); }
+
+  .reveal{ opacity:0; transform:translateY(12px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ .reveal{ opacity:1; transform:none; transition:none; } }
+  @media(max-width:540px){ .hero{ padding:62px 0 50px; } .register{ padding:42px 24px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <!-- 【要編集】研究室名 -->
+    <div class="brand">人と音の情報学研究室</div>
+    <!-- 【要編集】FORM_URL -->
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdnxsQx5bX2L9iMWNXfpU4ymZVYm8WVeR4zSJmuRrYkv4vkKA/viewform?usp=dialog" target="_blank" rel="noopener">登録する</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">筑波大学 人と音の情報学研究室 ／ 参加者募集</p>
+      <h1 class="reveal">発話とリズムの実験に<br><span class="nobr">協力してくれる方を募集しています。</span></h1>
+      <p class="lead reveal"><span class="nobr">指でリズムを刻みながら、短い文章を声に出して読む実験です。</span><br><span class="nobr">発話とリズム運動がどう影響し合うのかを調べています。</span></p>
+      <dl class="meta reveal">
+        <!-- 【要編集】時期・時間・場所 -->
+        <div><dt>実施時期</dt><dd>2026年 夏ごろ（予定）</dd></div>
+        <div><dt>所要時間</dt><dd>約60-90分</dd></div>
+        <div><dt>場所</dt><dd>筑波大学/出張実験</dd></div>
+      </dl>
+
+      <!-- 【要編集】FORM_URL -->
+      <a class="btn reveal" href="https://docs.google.com/forms/d/e/1FAIpQLSdnxsQx5bX2L9iMWNXfpU4ymZVYm8WVeR4zSJmuRrYkv4vkKA/viewform?usp=dialog" target="_blank" rel="noopener">待機リストに登録する <span class="arr">→</span></a>
+      <p class="cta-note reveal">※ いまは登録のみです。日程が決まり次第、ご連絡します。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="reveal">実験について</h2>
+      <!-- 【要編集】所要時間 -->
+      <p class="reveal"><span class="nobr">手指によるタッピングしながら、画面に出る短い文章を音読していただきます。</span><br>所要時間は約90分です。謝礼をお渡しします。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="reveal">参加条件</h2>
+      <!-- 【要編集】条件は研究計画に合わせて調整 -->
+      <ul class="checks reveal">
+        <li>日本語を母語とする方</li>
+        <li>18歳以上の方</li>
+        <li>聴力・発話に支障のない方</li>
+        <li>楽器経験の豊富な方</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" style="border-top:none; padding-bottom:0;">
+    <div class="wrap">
+      <div class="register reveal">
+        <!-- 【要編集】FORM_URL -->
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdnxsQx5bX2L9iMWNXfpU4ymZVYm8WVeR4zSJmuRrYkv4vkKA/viewform?usp=dialog" target="_blank" rel="noopener">登録フォームへ <span class="arr">→</span></a>
+        <p>1分ほどのフォームです。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <!-- 【要編集】研究室・担当者・連絡先・倫理審査番号 -->
+    <div class="lab">筑波大学 人と音の情報学研究室</div>
+    <div class="fmeta">
+      指導教員：寺澤洋子 / 実験者：荒木俊輝<br>
+      お問い合わせ：<a href="mailto:s2521674@u.tsukuba.ac.jp">s2521674@u.tsukuba.ac.jp</a><br>
+      倫理審査承認番号：第２４ ― １３８号
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:0.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
